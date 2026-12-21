@@ -48,4 +48,4 @@ A Maven-based Java Swing desktop application for student management, featuring u
 ## Notes
 
 * Built as a coursework/academic desktop application.
-* Sample credentials in `LoginDB.accdb` are fictional and stored in plain text without hashing or encryption.
+* Sample credentials in `LoginDB.accdb` are fictional and stored in plain text without hashing or encryption..
