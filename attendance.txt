@@ -1,2 +1,3 @@
-02-134261-035|Hamid Latif|OOP|3|3
-4324|fsfsd|eewfas|5|5
+02-134261-035|Hamid Latif|OOP|50|38
+02-134261-008|Ahsan Tahir|OOP|50|42
+02-134261-058|BK|OOP|50|45

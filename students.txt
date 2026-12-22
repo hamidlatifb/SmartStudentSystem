@@ -1,2 +1,3 @@
-02-134261-035|Hamid Latif|Computer Science|8|hamidlatifbaloch0@gmail.com|
+02-134261-035|Hamid Latif|Data Science|6|hamid@gmail.com|
 02-134261-058|BK|Computer Science|2|bk@test.com|9898
+02-134261-008|Ahsan Tahir|Software Engineering|1|ahsan@test.com|03000000001

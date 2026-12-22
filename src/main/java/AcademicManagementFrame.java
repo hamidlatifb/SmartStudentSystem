@@ -21,6 +21,7 @@ public class AcademicManagementFrame extends javax.swing.JFrame {
     initComponents();
     setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
     this.academicManager = academicManager;
+    this.academicManager.studentManager = studentManager;
     loadTable("");
 }
 
@@ -80,6 +81,17 @@ public class AcademicManagementFrame extends javax.swing.JFrame {
         for (String id : studentIds) {
             String gpa = String.format("%.2f", academicManager.calculateGPA(id));
             for (Course c : academicManager.courses) {
+                boolean hasAssessment = false;
+                for (Assessment a : academicManager.assessments) {
+                    if (a.getEnrollmentId().equalsIgnoreCase(id)
+                            && a.getCourseCode().equalsIgnoreCase(c.getCourseCode())) {
+                        hasAssessment = true;
+                        break;
+                    }
+                }
+                if (!hasAssessment) {
+                    continue;
+                }
                 double marks = academicManager.getCourseTotalMarks(id, c.getCourseCode());
                 String grade = academicManager.getLetterGrade(marks);
                 model.addRow(new Object[]{
@@ -153,15 +165,7 @@ public class AcademicManagementFrame extends javax.swing.JFrame {
             new String [] {
                 "Enrollment ID", "Course Code", "Course Title", "Credits Hours", "Total Marks", "Grade", "GPA"
             }
-        ) {
-            boolean[] canEdit = new boolean [] {
-                false, false, false, false, false, false, false
-            };
-
-            public boolean isCellEditable(int rowIndex, int columnIndex) {
-                return canEdit [columnIndex];
-            }
-        });
+        ));
         tblRecords.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
                 tblRecordsMouseClicked(evt);
@@ -469,7 +473,7 @@ public class AcademicManagementFrame extends javax.swing.JFrame {
             }
 
             academicManager.addAssessment(assessment);
-            loadTable(enrollmentId);
+            loadTable("");
             javax.swing.JOptionPane.showMessageDialog(this, "Assessment added successfully.");
         } 
         catch (NumberFormatException ex) {

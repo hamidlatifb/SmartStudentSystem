@@ -1,1 +1,2 @@
 OOP-123|OOP|3
+CSL-101|CP Lab|1

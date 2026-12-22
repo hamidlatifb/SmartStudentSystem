@@ -1,2 +1,11 @@
-02-134261-035|OOP-123|Mid Term|Mid Term|20.0
-02-134261-035|OOP-123|Final|Final|20.0
+02-134261-035|OOP-123|Final|Final|50.0
+02-134261-035|OOP-123|Assignment|Assignment|19.0
+02-134261-008|OOP-123|Assignment|Assignment|19.0
+02-134261-058|OOP-123|Final|Final|40.0
+02-134261-058|OOP-123|Assignment|Assignment|18.0
+02-134261-058|OOP-123|Mid Term|Mid Term|18.0
+02-134261-058|OOP-123|Quiz|Quiz|8.0
+02-134261-035|CSL-101|Final|Final|35.0
+02-134261-035|CSL-101|Mid Term|Mid Term|20.0
+02-134261-035|CSL-101|Assignment|Assignment|20.0
+02-134261-058|CSL-101|Assignment|Assignment|20.0

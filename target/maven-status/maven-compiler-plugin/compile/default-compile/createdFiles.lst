@@ -18,7 +18,6 @@ AcademicManager.class
 TestConnection.class
 LoginForm.class
 StudentManagementFrame.class
-AcademicManagementFrame$3.class
 AcademicManagementFrame.class
 ReportFrame.class
 AttendanceManagerFrame$1.class
